@@ -32,6 +32,7 @@
     "loom-delivery",
     "loom-schema",
     "slogan",
+    "watermill-nats",
     "watermill-solace"
   ]
 }

@@ -31,4 +31,5 @@
 - [loom-delivery](/loom-delivery)
 - [loom-schema](/loom-schema)
 - [slogan](/slogan)
+- [watermill-nats](/watermill-nats)
 - [watermill-solace](/watermill-solace)
