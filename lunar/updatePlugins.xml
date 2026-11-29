@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="net.internetisalie.lunar"
+          url="https://github.com/internetisalie/lunar/releases/download/v0.21.21/lunar-0.21.21.zip"
+          version="0.21.21">
+    <idea-version since-build="261"/>
+    <name>Lunar</name>
+    <vendor url="https://github.com/internetisalie/lunar">internetisalie</vendor>
+    <description>Lua 5.1–5.5 language support: highlighting, completion, navigation, type inference, LuaCATS, debugging and test running.</description>
+  </plugin>
+</plugins>
