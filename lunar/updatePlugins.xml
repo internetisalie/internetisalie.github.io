@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
   <plugin id="net.internetisalie.lunar"
-          url="https://github.com/internetisalie/lunar/releases/download/v0.21.21/lunar-0.21.21.zip"
-          version="0.21.21">
+          url="https://github.com/internetisalie/lunar/releases/download/v0.21.22/lunar-0.21.22.zip"
+          version="0.21.22">
     <idea-version since-build="261"/>
     <name>Lunar</name>
     <vendor url="https://github.com/internetisalie/lunar">internetisalie</vendor>
