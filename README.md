@@ -31,6 +31,7 @@
 - [loom-delivery](/loom-delivery)
 - [loom-schema](/loom-schema)
 - [lunar](/lunar/updatePlugins.xml) — IntelliJ plugin repository for Lunar
+- [scenariotest](/scenariotest)
 - [slogan](/slogan)
 - [watermill-nats](/watermill-nats)
 - [watermill-solace](/watermill-solace)

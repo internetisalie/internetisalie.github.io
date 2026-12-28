@@ -31,6 +31,7 @@
     "loom-cli",
     "loom-delivery",
     "loom-schema",
+    "scenariotest",
     "slogan",
     "watermill-nats",
     "watermill-solace"
